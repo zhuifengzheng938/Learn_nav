@@ -197,6 +197,43 @@ my_robot_description_uninstall/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_robot_description_uninstall.dir/build.make CMakeFiles/my_robot_description_uninstall.dir/build
 .PHONY : my_robot_description_uninstall/fast
 
+#=============================================================================
+# Target rules for targets named straight_line_planner
+
+# Build rule for target.
+straight_line_planner: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 straight_line_planner
+.PHONY : straight_line_planner
+
+# fast build rule for target.
+straight_line_planner/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/straight_line_planner.dir/build.make CMakeFiles/straight_line_planner.dir/build
+.PHONY : straight_line_planner/fast
+
+src/straight_line_planner.o: src/straight_line_planner.cpp.o
+.PHONY : src/straight_line_planner.o
+
+# target to build an object file
+src/straight_line_planner.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/straight_line_planner.dir/build.make CMakeFiles/straight_line_planner.dir/src/straight_line_planner.cpp.o
+.PHONY : src/straight_line_planner.cpp.o
+
+src/straight_line_planner.i: src/straight_line_planner.cpp.i
+.PHONY : src/straight_line_planner.i
+
+# target to preprocess a source file
+src/straight_line_planner.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/straight_line_planner.dir/build.make CMakeFiles/straight_line_planner.dir/src/straight_line_planner.cpp.i
+.PHONY : src/straight_line_planner.cpp.i
+
+src/straight_line_planner.s: src/straight_line_planner.cpp.s
+.PHONY : src/straight_line_planner.s
+
+# target to generate assembly for a file
+src/straight_line_planner.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/straight_line_planner.dir/build.make CMakeFiles/straight_line_planner.dir/src/straight_line_planner.cpp.s
+.PHONY : src/straight_line_planner.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -212,6 +249,10 @@ help:
 	@echo "... test"
 	@echo "... my_robot_description_uninstall"
 	@echo "... uninstall"
+	@echo "... straight_line_planner"
+	@echo "... src/straight_line_planner.o"
+	@echo "... src/straight_line_planner.i"
+	@echo "... src/straight_line_planner.s"
 .PHONY : help
 
 

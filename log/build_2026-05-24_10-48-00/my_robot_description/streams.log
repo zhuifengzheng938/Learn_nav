@@ -1,0 +1,66 @@
+[0.006s] Invoking command in '/home/ubuntu22/learn_nav/build/my_robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu22/learn_nav/build/my_robot_description -- -j24 -l24
+[0.049s] [100%] Built target straight_line_planner
+[0.059s] Invoked command in '/home/ubuntu22/learn_nav/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu22/learn_nav/build/my_robot_description -- -j24 -l24
+[0.068s] Invoking command in '/home/ubuntu22/learn_nav/build/my_robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu22/learn_nav/build/my_robot_description
+[0.073s] -- Install configuration: ""
+[0.073s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/global_planner_plugin.xml
+[0.073s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/lib/libstraight_line_planner.so
+[0.073s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/include
+[0.074s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/include/my_robot_description
+[0.074s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/include/my_robot_description/straight_line_planner.hpp
+[0.074s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/global_planner_plugin.xml
+[0.074s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch
+[0.074s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/__pycache__
+[0.074s] -- Installing: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/__pycache__/gazebo_sim.launch.cpython-310.pyc
+[0.074s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/static_map.launch.py
+[0.074s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/pb2025_display.launch.py
+[0.074s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/gazebo_sim.launch.py
+[0.074s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/nav2.launch.py
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/amcl.launch.py
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/slam_gazebo.launch.py
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/nav_all.launch.py
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/display.launch.py
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/urdf
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/urdf/robot.urdf.xacro
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/config
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/config/amcl.yaml
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/config/display.rviz
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/config/static_map.rviz
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/config/slam_toolbox.yaml
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/config/gazebo_test.rviz
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/config/nav2_params.yaml
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/world
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/world/empty.world
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/world/custom_room.world
+[0.075s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/world/rm_2026_practice.world
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/map
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/map/room.pgm
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/map/rmuc_2025.yaml
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/map/rmuc_2025.pgm
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/map/room.yaml
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/behavior_trees
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/behavior_trees/navigate_to_pose_dual_planner.xml
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/environment/library_path.sh
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/environment/library_path.dsv
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/ament_index/resource_index/package_run_dependencies/my_robot_description
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/ament_index/resource_index/parent_prefix_path/my_robot_description
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/environment/ament_prefix_path.sh
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/environment/ament_prefix_path.dsv
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/environment/path.sh
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/environment/path.dsv
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/local_setup.bash
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/local_setup.sh
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/local_setup.zsh
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/local_setup.dsv
+[0.076s] -- Installing: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/package.dsv
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/ament_index/resource_index/packages/my_robot_description
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/ament_index/resource_index/nav2_core__pluginlib__plugin/my_robot_description
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/export_my_robot_descriptionExport.cmake
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/export_my_robot_descriptionExport-noconfig.cmake
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/ament_cmake_export_targets-extras.cmake
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig.cmake
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig-version.cmake
+[0.076s] -- Up-to-date: /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/package.xml
+[0.076s] Invoked command in '/home/ubuntu22/learn_nav/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu22/learn_nav/build/my_robot_description

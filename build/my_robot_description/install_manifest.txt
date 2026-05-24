@@ -1,3 +1,7 @@
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/global_planner_plugin.xml
+/home/ubuntu22/learn_nav/install/my_robot_description/lib/libstraight_line_planner.so
+/home/ubuntu22/learn_nav/install/my_robot_description/include/my_robot_description/straight_line_planner.hpp
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/global_planner_plugin.xml
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/__pycache__/gazebo_sim.launch.cpython-310.pyc
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/static_map.launch.py
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/pb2025_display.launch.py
@@ -5,6 +9,7 @@
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/nav2.launch.py
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/amcl.launch.py
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/slam_gazebo.launch.py
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/nav_all.launch.py
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/launch/display.launch.py
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/urdf/robot.urdf.xacro
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/config/amcl.yaml
@@ -20,6 +25,10 @@
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/map/rmuc_2025.yaml
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/map/rmuc_2025.pgm
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/map/room.yaml
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/behavior_trees/navigate_to_pose_minimal.xml
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/behavior_trees/navigate_to_pose_dual_planner.xml
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/environment/library_path.sh
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/environment/library_path.dsv
 /home/ubuntu22/learn_nav/install/my_robot_description/share/ament_index/resource_index/package_run_dependencies/my_robot_description
 /home/ubuntu22/learn_nav/install/my_robot_description/share/ament_index/resource_index/parent_prefix_path/my_robot_description
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/environment/ament_prefix_path.sh
@@ -32,6 +41,12 @@
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/local_setup.dsv
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/package.dsv
 /home/ubuntu22/learn_nav/install/my_robot_description/share/ament_index/resource_index/packages/my_robot_description
+/home/ubuntu22/learn_nav/install/my_robot_description/share/ament_index/resource_index/nav2_core__pluginlib__plugin/my_robot_description
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/export_my_robot_descriptionExport.cmake
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/export_my_robot_descriptionExport-noconfig.cmake
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/ament_cmake_export_targets-extras.cmake
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/ament_cmake_export_include_directories-extras.cmake
+/home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/ament_cmake_export_dependencies-extras.cmake
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig.cmake
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig-version.cmake
 /home/ubuntu22/learn_nav/install/my_robot_description/share/my_robot_description/package.xml

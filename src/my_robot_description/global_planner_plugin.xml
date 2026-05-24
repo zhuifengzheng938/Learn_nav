@@ -1,0 +1,5 @@
+<library path="straight_line_planner">
+  <class name="my_robot_description/StraightLinePlanner" type="my_robot_description::StraightLinePlanner" base_class_type="nav2_core::GlobalPlanner">
+    <description>Minimal straight-line planner for learning pluginlib layering.</description>
+  </class>
+</library>

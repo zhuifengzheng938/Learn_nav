@@ -3,28 +3,40 @@
 <package format="3">
   <name>my_robot_description</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>My robot description and navigation practice package.</description>
   <maintainer email="ubuntu22@todo.todo">ubuntu22</maintainer>
   <license>TODO: License declaration</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
+  <depend>geometry_msgs</depend>
+  <depend>nav2_costmap_2d</depend>
+  <depend>nav2_core</depend>
+  <depend>nav2_util</depend>
+  <depend>nav_msgs</depend>
+  <depend>pluginlib</depend>
+  <depend>rclcpp</depend>
+  <depend>rclcpp_lifecycle</depend>
+  <depend>tf2_ros</depend>
+
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
 
+  <exec_depend>slam_toolbox</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>joint_state_publisher_gui</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  <exec_depend>nav2_map_server</exec_depend>
+  <exec_depend>nav2_lifecycle_manager</exec_depend>
+  <exec_depend>nav2_amcl</exec_depend>
+
   <export>
     <build_type>ament_cmake</build_type>
-    <exec_depend>slam_toolbox</exec_depend>  
-    <exec_depend>launch</exec_depend>
-    <exec_depend>launch_ros</exec_depend>
-    <exec_depend>ament_index_python</exec_depend>                                 
-    <exec_depend>robot_state_publisher</exec_depend>      
-    <exec_depend>gazebo_ros</exec_depend>                          
-    <exec_depend>joint_state_publisher_gui</exec_depend>                          
-    <exec_depend>rviz2</exec_depend>                                              
-    <exec_depend>xacro</exec_depend>    
-    <exec_depend>nav2_map_server</exec_depend>                                          
-    <exec_depend>nav2_lifecycle_manager</exec_depend>    
-    <exec_depend>nav2_amcl</exec_depend>    
+    <nav2_core plugin="${prefix}/global_planner_plugin.xml" />
   </export>
 </package>

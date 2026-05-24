@@ -12,15 +12,15 @@ def generate_launch_description():
                                                                                     
     nav2_bringup_dir = get_package_share_directory('nav2_bringup')                      
                                                                                     
-    map_file = os.path.join(package_path, 'map', 'room.yaml')                           
+    #map_file = os.path.join(package_path, 'map', 'room.yaml')                           
     nav2_params_file = os.path.join(package_path, 'config', 'nav2_params.yaml')     
                                                                                         
     nav2_bringup = IncludeLaunchDescription(                                            
         PythonLaunchDescriptionSource(                                                  
-            os.path.join(nav2_bringup_dir, 'launch', 'bringup_launch.py')               
+            os.path.join(nav2_bringup_dir, 'launch', 'navigation_launch.py')               
         ),                                                                              
         launch_arguments={                                                              
-            'map': map_file,                                                            
+            #'map': map_file,                                                            
             'use_sim_time': 'true',                                                 
             'params_file': nav2_params_file,                                            
         }.items()
