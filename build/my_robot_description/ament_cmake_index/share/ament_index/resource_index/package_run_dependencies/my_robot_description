@@ -1,1 +1,0 @@
-geometry_msgs;nav2_costmap_2d;nav2_core;nav2_util;nav_msgs;pluginlib;rclcpp;rclcpp_lifecycle;tf2_ros;slam_toolbox;launch;launch_ros;ament_index_python;robot_state_publisher;gazebo_ros;joint_state_publisher_gui;rviz2;xacro;nav2_map_server;nav2_lifecycle_manager;nav2_amcl;ament_lint_auto;ament_lint_common

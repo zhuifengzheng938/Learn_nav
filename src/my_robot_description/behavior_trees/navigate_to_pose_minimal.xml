@@ -14,7 +14,7 @@
           planner_id="{selected_planner}"/>                                   
       </RateController>      
 
-      <ControllerSelector                                                     
+      <ControllerSelector
           topic_name="controller_selector"
           default_controller="FollowPath"
           selected_controller="{selected_controller}"/>                         

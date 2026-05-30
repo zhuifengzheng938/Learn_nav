@@ -23,7 +23,7 @@
 
         <ControllerSelector
           topic_name="controller_selector"
-          default_controller="FollowPath"                                             
+          default_controller="FollowPath"
           selected_controller="{selected_controller}"/>
 
         <GoalCheckerSelector
